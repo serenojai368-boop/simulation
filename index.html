@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>3D Day and Night City Simulation</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <div class="panel">
+        <h1>DAY & NIGHT CITY</h1>
+        <p>DRAG TO ROTATE • SCROLL OR PINCH TO ZOOM</p>
+    </div>
+
+    <div id="status">☀ DAY TIME</div>
+
+    <div class="controls">
+        <button onclick="startSimulation()">START</button>
+        <button onclick="pauseSimulation()">PAUSE</button>
+        <button onclick="setDay()">DAY</button>
+        <button onclick="setNight()">NIGHT</button>
+    </div>
+
+    <canvas id="scene"></canvas>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
